@@ -172,7 +172,7 @@ const posts = {
       <p>We live in the age of data. A child who can read a chart, interpret basic statistics, and understand what data tells a story — and what it doesn't — is equipped for a world drowning in information. Start with simple spreadsheet exercises in Excel or Google Sheets.</p>
 
       <h2>5. Cybersecurity Basics</h2>
-      <p>Understanding how to create strong passwords, recognise phishing attempts, protect personal information, and use VPNs is not optional in 2025. Digital safety education should be as standard as road safety education. This is a life skill.</p>
+      <p>Understanding how to create strong passwords, recognise phishing attempts and protect personal information. Digital safety education should be as standard as road safety education. This is a life skill.</p>
 
       <h2>6. Content Creation</h2>
       <p>The ability to create — videos, graphics, podcasts, websites — is one of the most powerful skills in the modern economy. Tools like Canva, DaVinci Resolve, and WordPress are either free or low-cost. A child who can tell a story digitally has the foundation for a career in almost any industry.</p>
